@@ -1,0 +1,617 @@
+/* Custom styles for MACH · Nebula Design System portfolio page */
+
+.mach-page {
+    --mach-body-size: 22px;
+    --mach-ink: #271a38;
+    --mach-muted: #73628a;
+    --mach-border: #e8e0f3;
+    --mach-card: #f5f0fb;
+    --mach-accent: #6200ee;
+    --mach-accent-soft: #f5eeff;
+    --mach-success: #008226;
+    --mach-success-soft: #e3f7ea;
+    --mach-dark-bg: #271a38;
+    --mach-dark-border: #4b3569;
+    --mach-on-dark: #f8f4ff;
+    --mach-on-dark-muted: #c3b4dc;
+    --mach-font-ui: 'Nunito', sans-serif;
+    --mach-gutter: 0px;
+}
+
+@media (max-width: 1408px) {
+    .mach-page {
+        --mach-gutter: 32px;
+    }
+
+    .mach-page .container {
+        padding: 0 var(--mach-gutter);
+        box-sizing: border-box;
+    }
+}
+
+@media (max-width: 768px) {
+    .mach-page {
+        --mach-gutter: var(--spacing-sm);
+    }
+}
+
+.mach-section {
+    background-color: var(--white);
+    padding: var(--spacing-2xl) 0;
+}
+
+/* ─── Section title (heading left / text right) ─── */
+.mach-title-row {
+    display: flex;
+    gap: var(--spacing-xl);
+    align-items: flex-start;
+    width: 100%;
+}
+
+.mach-title-row > * {
+    flex: 1 1 0;
+    min-width: 0;
+}
+
+.mach-h2 {
+    font-family: var(--font-display);
+    font-size: var(--font-size-h2);
+    font-weight: 500;
+    line-height: 1.2;
+    color: var(--text-title);
+    text-transform: uppercase;
+    margin: 0;
+}
+
+.mach-body {
+    font-family: var(--font-display);
+    font-size: var(--mach-body-size);
+    line-height: 1.2;
+    color: var(--text-body);
+    margin: 0;
+}
+
+.mach-block {
+    margin-top: var(--spacing-xl);
+}
+
+/* ─── Images ─── */
+.mach-figure {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.mach-figure img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+/* ─── Intro: El sistema Nebula ─── */
+.mach-intro {
+    display: flex;
+    gap: var(--spacing-xl);
+    align-items: flex-start;
+}
+
+.mach-intro-left {
+    flex: 1 1 0;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-md);
+}
+
+.mach-intro-right {
+    flex: 0 0 567px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--spacing-lg);
+}
+
+.mach-phone {
+    width: 482px;
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.mach-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.mach-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 16px 8px 14px;
+    border: 1px solid var(--mach-success);
+    border-radius: 999px;
+    background: var(--mach-success-soft);
+    color: var(--mach-success);
+    font-family: var(--mach-font-ui);
+    font-size: 16px;
+    line-height: 24px;
+    white-space: nowrap;
+}
+
+.mach-chip svg {
+    flex: none;
+}
+
+.mach-stats {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    padding-top: 64px;
+    margin: 0;
+}
+
+.mach-stat {
+    display: flex;
+    flex-direction: column;
+    gap: var(--body-small);
+}
+
+.mach-stat-value {
+    font-family: var(--font-display);
+    font-size: var(--font-size-h2);
+    line-height: 1;
+    color: #1a1a1a;
+    margin: 0;
+}
+
+.mach-stat-label {
+    font-family: 'Inter', var(--font-ui);
+    font-size: 18px;
+    color: #737373;
+    margin: 0;
+}
+
+/* ─── Fundamentos cards ─── */
+.mach-foundations {
+    display: grid;
+    grid-template-columns: repeat(3, 372px);
+    gap: 16px;
+    justify-content: center;
+}
+
+.mach-fcard {
+    display: flex;
+    flex-direction: column;
+    padding: 4px;
+    background: var(--white);
+    border: 1px solid var(--mach-border);
+    border-radius: 20px;
+    filter: drop-shadow(0 8px 12px rgba(0, 0, 0, 0.05)) drop-shadow(0 2px 3px rgba(0, 0, 0, 0.06));
+    min-height: 304px;
+}
+
+.mach-fcard-visual {
+    position: relative;
+    height: 148px;
+    border-radius: 16px;
+    background: var(--mach-card);
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.mach-fcard-text {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.mach-fcard-title {
+    font-family: var(--mach-font-ui);
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 24px;
+    letter-spacing: -0.036px;
+    color: var(--mach-ink);
+    margin: 0;
+}
+
+.mach-fcard-desc {
+    font-family: var(--mach-font-ui);
+    font-size: 16px;
+    line-height: 24px;
+    color: var(--mach-muted);
+    margin: 0;
+}
+
+/* Visual: color */
+.fv-color {
+    flex-direction: column;
+}
+
+.fv-color-bar {
+    display: flex;
+}
+
+.fv-color-bar span {
+    width: 82px;
+    height: 62px;
+}
+
+
+/* Visual: tipografía */
+.fv-type {
+    font-family: var(--mach-font-ui);
+    font-weight: 700;
+    font-size: 64px;
+    line-height: 66px;
+    letter-spacing: -1.6px;
+    color: var(--mach-ink);
+}
+
+/* Visual: espaciado */
+.fv-spacing {
+    flex-direction: column;
+    gap: 10px;
+}
+
+.fv-spacing span {
+    width: 136px;
+    height: 22px;
+    border-radius: 6px;
+    background: var(--mach-border);
+}
+
+/* Visual: íconos */
+.fv-icons {
+    gap: 18px;
+}
+
+.fv-icons span {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    background: var(--white);
+}
+
+.fv-icons span.is-active {
+    background: var(--mach-accent);
+}
+
+/* Visual: grillas */
+.fv-grid {
+    justify-content: flex-start;
+    padding-left: 34px;
+    gap: 8px;
+}
+
+.fv-grid span {
+    width: 22px;
+    height: 90px;
+    border-radius: 2px;
+    background: var(--mach-border);
+    flex: none;
+}
+
+
+/* Visual: sombras */
+.fv-shadow-tile {
+    width: 96px;
+    height: 96px;
+    border-radius: 22px;
+    background: var(--white);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06), 0 12px 32px -4px rgba(0, 0, 0, 0.08);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--mach-font-ui);
+    font-weight: 600;
+    font-size: 30px;
+    line-height: 37px;
+    letter-spacing: -0.24px;
+    color: var(--mach-ink);
+}
+
+/* ─── Tokens (dark) ─── */
+.mach-tokens {
+    background: var(--mach-dark-bg);
+    padding: var(--spacing-2xl) 0;
+    overflow: hidden;
+}
+
+.mach-tokens-head .mach-h2 {
+    color: var(--white);
+}
+
+.mach-tokens-head .mach-body {
+    color: var(--mach-on-dark);
+}
+
+.mach-tokens-stack {
+    position: relative;
+    width: min(1150px, 100%);
+    height: 932px;
+    margin: var(--spacing-xl) auto 0 calc(50% - 595px);
+}
+
+.mach-tokens-stack .tk-wrap {
+    position: absolute;
+    width: 77.57%;
+}
+
+.mach-tokens-stack .tk-radios-wrap {
+    top: 0;
+    right: 0;
+    z-index: 2;
+}
+
+.mach-tokens-stack .tk-espaciado-wrap {
+    top: 420px;
+    left: 0;
+    z-index: 1;
+}
+
+/* Token tables (Panel · Radios / Panel · Espaciado) */
+.tk-panel {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    padding: 20px 16px;
+    border: 1px solid var(--mach-dark-border);
+    border-radius: 24px;
+    background: #2f2145;
+    color: var(--mach-on-dark);
+    font-family: 'Roboto Mono', monospace;
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 16px;
+    text-align: left;
+}
+
+.tk-panel.tk-radios {
+    background: #341957;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06), 0 12px 32px -4px rgba(0, 0, 0, 0.08);
+}
+
+.tk-panel th {
+    padding: 8px 0 16px;
+    font-family: var(--mach-font-ui);
+    font-weight: 600;
+    font-size: 12px;
+    line-height: 16px;
+    letter-spacing: 0.048px;
+    text-transform: uppercase;
+    color: var(--mach-on-dark-muted);
+    white-space: nowrap;
+}
+
+.tk-panel td {
+    height: 48px;
+    padding: 0;
+    border-bottom: 1px solid rgba(75, 53, 105, 0.6);
+    white-space: nowrap;
+    vertical-align: middle;
+}
+
+.tk-panel th:first-child,
+.tk-panel td:first-child {
+    padding-left: 32px;
+    width: 110px;
+}
+
+.tk-panel th:nth-child(2),
+.tk-panel td:nth-child(2) { width: 48px; }
+
+.tk-panel th:nth-child(3),
+.tk-panel td:nth-child(3) { width: 220px; }
+
+.tk-panel th:nth-child(4),
+.tk-panel td:nth-child(4) { width: 120px; }
+
+.tk-panel td:last-child {
+    padding-right: 32px;
+    text-align: right;
+}
+
+.tk-pill {
+    display: inline-block;
+    padding: 4px 10px;
+    border: 1px solid var(--mach-dark-border);
+    border-radius: 999px;
+}
+
+.tk-var {
+    display: inline-block;
+    padding: 4px 8px;
+    border: 1px solid var(--mach-dark-border);
+    border-radius: 6px;
+}
+
+.tk-arrow {
+    font-family: var(--mach-font-ui);
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    color: var(--mach-on-dark-muted);
+}
+
+.tk-note {
+    color: var(--mach-on-dark-muted);
+}
+
+/* ─── Botones ─── */
+.mach-buttons-props {
+    display: flex;
+    justify-content: center;
+    margin-top: var(--spacing-xl);
+}
+
+.mach-buttons-props img {
+    width: 260px;
+    height: auto;
+    display: block;
+}
+
+/* ─── Key point (switches) ─── */
+.mach-keypoint {
+    display: flex;
+    justify-content: flex-start;
+}
+
+.mach-keypoint > div {
+    width: 546px;
+    max-width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-xs);
+    font-family: var(--font-display);
+    font-size: var(--mach-body-size);
+}
+
+.mach-keypoint strong {
+    font-weight: 700;
+    color: var(--text-title);
+}
+
+.mach-keypoint p {
+    margin: 0;
+    color: var(--text-body);
+}
+
+/* Max widths per design */
+.w-1103 { max-width: 1103px; }
+.w-1150 { max-width: 1150px; }
+.w-1190 { max-width: 1190px; }
+.w-1198 { max-width: 1198px; }
+.w-1128 { max-width: 1128px; }
+
+/* ==========================================================================
+   Responsive
+   ========================================================================== */
+@media (max-width: 1240px) {
+    .mach-foundations {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+
+    .mach-tokens-stack {
+        margin-left: auto;
+    }
+}
+
+@media (max-width: 991px) {
+    .mach-page {
+        --mach-body-size: 18px;
+    }
+
+    .mach-section {
+        padding: var(--container-padding) 0;
+    }
+
+    .mach-h2,
+    .mach-stat-value {
+        font-size: 40px;
+    }
+
+    .mach-title-row,
+    .mach-intro {
+        flex-direction: column;
+        gap: var(--spacing-md);
+    }
+
+    /* Mobile order per design: title, text, chips, phone, text, stats */
+    .mach-intro-left,
+    .mach-intro-right {
+        display: contents;
+    }
+
+    .mach-intro .mach-chips { order: 1; }
+    .mach-intro .mach-phone { order: 2; }
+    .mach-intro-right .mach-body { order: 3; }
+    .mach-intro .mach-stats { order: 4; }
+
+    .mach-phone {
+        width: 100%;
+        max-width: 482px;
+    }
+
+    .mach-stats {
+        padding-top: var(--spacing-md);
+    }
+
+    .mach-block {
+        margin-top: var(--spacing-md);
+    }
+
+    .mach-foundations {
+        grid-template-columns: 1fr;
+    }
+
+    .mach-fcard {
+        min-height: 0;
+    }
+
+    /* Wide showcases scroll horizontally on small screens (per mobile design) */
+    .mach-scroll {
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        justify-content: flex-start;
+        margin-right: calc(-1 * var(--mach-gutter));
+        padding-right: var(--mach-gutter);
+        scrollbar-width: none;
+    }
+
+    .mach-scroll::-webkit-scrollbar {
+        display: none;
+    }
+
+    .mach-scroll img {
+        width: 800px;
+        max-width: none;
+        flex: none;
+    }
+
+    .mach-scroll.is-tall img {
+        width: 1100px;
+    }
+
+    .mach-tokens {
+        padding: var(--container-padding) 0;
+    }
+
+
+
+    .mach-tokens-stack {
+        position: static;
+        width: auto;
+        height: auto;
+        margin: var(--spacing-md) 0 0;
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+    }
+
+    .mach-tokens-stack .tk-wrap {
+        position: static;
+        width: auto;
+        padding-bottom: 24px;
+    }
+
+    .tk-panel {
+        min-width: 760px;
+    }
+
+}
+
+@media (max-width: 480px) {
+    .fv-grid span:nth-child(n + 9) {
+        display: none;
+    }
+
+}
